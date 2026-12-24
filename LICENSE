@@ -1,0 +1,19 @@
+Copyright (c) 2026 Akarsh Verma. All rights reserved.
+
+The source code, text, design and images of the Saarth website are proprietary.
+
+No permission is granted to copy, modify, publish, distribute, sublicense or
+sell any part of it without prior written permission from the copyright holder.
+The repository is public so that the site can be published. Viewing it on GitHub,
+and using the features GitHub's terms give every user of a public repository,
+does not grant any further rights.
+
+Third-party material remains the property of its owners and stays under its own
+licence:
+
+- The fonts in src/assets/fonts/ and dist/assets/fonts/ are under the SIL Open
+  Font License 1.1. Each font family has its licence file beside it.
+
+THIS MATERIAL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES
+OR OTHER LIABILITY ARISING FROM IT OR ITS USE.
